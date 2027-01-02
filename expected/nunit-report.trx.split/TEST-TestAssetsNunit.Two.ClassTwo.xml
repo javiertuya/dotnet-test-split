@@ -8,13 +8,9 @@ MESSAGE:
 
 +++++++++++++++++++
 STACK TRACE:
-   at NUnit.Framework.Legacy.ClassicAssert.AreEqual(Object expected, Object actual)
    at TestAssetsNunit.Two.ClassTwo.TestTwoTwoParametrized(Int32 expected, Int32 actual) in /home/runner/work/dotnet-test-split/dotnet-test-split/TestAssetsNunit/TestAssetsNunit.cs:line 80
-   at InvokeStub_ClassTwo.TestTwoTwoParametrized(Object, Span`1)
 
-1)    at NUnit.Framework.Legacy.ClassicAssert.AreEqual(Object expected, Object actual)
-   at TestAssetsNunit.Two.ClassTwo.TestTwoTwoParametrized(Int32 expected, Int32 actual) in /home/runner/work/dotnet-test-split/dotnet-test-split/TestAssetsNunit/TestAssetsNunit.cs:line 80
-   at InvokeStub_ClassTwo.TestTwoTwoParametrized(Object, Span`1)
+1)    at TestAssetsNunit.Two.ClassTwo.TestTwoTwoParametrized(Int32 expected, Int32 actual) in /home/runner/work/dotnet-test-split/dotnet-test-split/TestAssetsNunit/TestAssetsNunit.cs:line 80
 
 </failure></testcase>
 <testcase classname="TestAssetsNunit.Two.ClassTwo" name="TestTwoTwoParametrized(4,2)" outcome="Passed" time="0.000572" />
